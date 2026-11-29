@@ -85,6 +85,4 @@ mas "Leaf", id: 576338668
 # brew "summarize"
 # brew "gogcli"
 # tap "steipete/tap"; brew "steipete/tap/goplaces"; brew "steipete/tap/wacli"
-# cask "tigervnc"
-# cask "nodebox"
 # cask "keycastr"
