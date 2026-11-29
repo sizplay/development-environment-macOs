@@ -59,7 +59,6 @@ cask "gcloud-cli"
 cask "codexbar"
 cask "capcut"
 cask "vrew"
-cask "garmin-express"
 
 # --- App Store (먼저 App Store 에 로그인) ---
 mas "KakaoTalk", id: 869223134
@@ -86,7 +85,6 @@ mas "Leaf", id: 576338668
 # brew "summarize"
 # brew "gogcli"
 # tap "steipete/tap"; brew "steipete/tap/goplaces"; brew "steipete/tap/wacli"
-# cask "displaylink"
 # cask "tigervnc"
 # cask "nodebox"
 # cask "keycastr"
