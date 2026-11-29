@@ -68,8 +68,15 @@ mas "Amphetamine", id: 937984704
 mas "JustFocus", id: 1142151959
 mas "Leaf", id: 576338668
 
-# --- brew 에 없어 직접 받는 앱 ---
-# Orca (번들 ID com.stablyai.orca) — cask "orca" 는 이름만 같은 다른 프로그램이라 쓰지 않는다
+# --- brew 에 없어 직접 받는 앱 (2026-11 에 깔려 있던 것) ---
+# Orca (com.stablyai.orca) — cask "orca" 는 이름만 같은 다른 프로그램이라 쓰지 않는다
+# ego lite (com.citrolabs.ego.lite) — AI 에이전트용 브라우저. ego-browser CLI 가 같이 온다
+# CuaDriver (com.trycua.driver) — cua-driver CLI 의 앱
+# Edits (com.burbn.basel.mac) — 인스타그램 영상 편집 앱
+#
+# --- 넣지 않는 것: 필요할 때 해당 사이트가 다시 설치한다 ---
+# KollusAgent(강의 영상 재생), IPinside·MaSafeViewer·MDMBroker·Delfino·Veraport(은행·공공 보안 프로그램)
+# Google Docs/Sheets/Slides 는 Chrome 에서 "앱으로 설치"한 바로가기다
 
 # --- 선택: 2026-11 에 깔려 있었지만 계속 쓰는지 확인하지 못한 것 ---
 # brew "neonctl"

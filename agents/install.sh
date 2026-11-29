@@ -39,6 +39,7 @@ cat <<'NOTE'
 
 == 손으로 하는 것
 - 각 CLI 로그인: claude, codex, gemini, gh auth login, vercel login, supabase login, gcloud auth login
-- 이 스크립트가 다루지 않는 도구(각자 설치 프로그램 사용): cursor-agent, grok, hermes, trail, graft, ego-browser
+- 이 스크립트가 다루지 않는 도구(각자 설치 프로그램 사용): cursor-agent, grok, hermes, trail, graft
+- 앱과 함께 오는 CLI: ego-browser(ego lite), cua-driver(CuaDriver), aside(Aside), orca(Orca)
 - 로컬 패치 재적용: twitter-cli(search 404), agent-reach(CDP 포트 9223) — 새로 깔면 원래대로 돌아간다
 NOTE

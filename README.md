@@ -42,7 +42,7 @@ bash agents/install.sh       # AI 에이전트와 전역 CLI
 - **에이전트 설정**: `~/.claude`(CLAUDE.md, settings, agents, skills, memory), `~/.codex`·`~/.gemini`의 설정 파일
 - **로그인**: `gh auth login`, `vercel login`, `supabase login`, `gcloud auth login`, 각 에이전트 CLI
 - **앱 설정**: Alfred 환경설정·워크플로와 라이선스, Magnet
-- **brew에 없는 앱**: Orca
+- **brew에 없는 앱**: Orca, ego lite, CuaDriver, Edits — 각자 공식 사이트에서 받는다. `Brewfile` 아래쪽 주석에 목록이 있다
 - **`p10k configure`**: 프롬프트 모양은 새 기기에서 다시 고른다 (`~/.p10k.zsh`는 저장소에 없다)
 
 ## 함정
