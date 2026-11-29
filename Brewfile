@@ -1,59 +1,85 @@
 # frozen_string_literal: true
+# 2026-11 기준으로 실제 쓰는 것만 적었다. 설치: brew bundle --file=./Brewfile
+# 영상·자막 도구(ffmpeg-full, ffmpeg@7, yt-dlp, auto-editor, tesseract)는 여기 없다 —
+# sizplay/personal 의 youtube_projects/scripts/bootstrap_machine.sh 가 설치한다.
 
-brew 'mas'
-# brew 'git-flow'
-brew 'python3'
-brew 'nvm'
-brew "yarn"
-brew 'watchman'
-brew 'asdf'
-# zsh is default in MacOS Catalina
-# brew "zsh"
-# brew 'gh'
+# --- 셸·기본 도구 ---
+brew "coreutils"
+brew "curl"
+brew "git"
+brew "git-lfs"
+brew "git-filter-repo"
+brew "gh"
+brew "fzf"
+brew "zoxide"
+brew "ripgrep"
+brew "bat"
+brew "lsd"
+brew "jq"
+brew "tmux"
+brew "lazygit"
+brew "yazi"
+brew "glow"
+brew "mas"
 
-mas 'KakaoTalk', id: 869223134
-mas 'Slack', id: 803453959
-mas 'Magnet', id: 441258766
-# Quiver should be matched with dropbox
-# mas 'Quiver', id: 866773894
-# mas 'Things3', id: 904280696
-mas 'JustFocus', id: 1142151959
-# mas 'Leaf', id: 576338668
-# mas 'Amphetamine', id: 937984704
+# --- 언어·런타임 ---
+brew "fnm"        # Node 버전 관리자는 fnm 하나만 쓴다 (nvm·asdf 는 뺐다)
+brew "pnpm"
+brew "uv"         # Python venv·도구 설치
+brew "pipx"
+brew "go"
 
-tap 'adoptopenjdk/openjdk'
-cask 'adoptopenjdk8'
-# cask 'android-studio'
-# cask 'postman'
-# cask 'google-chrome'
-cask 'iterm2'
-# cask 'github'
-# cask 'setapp'
-# should add a license key
-# cask 'alfred'
-cask 'notion'
-# cask 'zeplin'
-cask 'dropbox'
-# cask 'keycastr'
-# cask 'maccy'
-# setapp
-# Step Two
-# Bartender
-# Swish
-# ClearVPN
-# NotePlan
-# Capto
-# CleanMyMac X
-# Folx
-# InstaCal
-# Dash
-# QuickLens
-# DevUtils.app
-# Hype
-# Expressions
-# Noizio
-# JustStream
-# Movist Pro
-# BetterTouchTool
-# secrets
-# sizzy
+# --- 서비스·문서 도구 ---
+brew "supabase"   # 버전은 resume-builder CI 와 맞출 것
+brew "libpq"      # psql
+brew "rclone"     # Cloudflare R2 백업
+brew "pandoc"
+brew "poppler"
+
+# --- 글꼴 (셸 프롬프트·터미널용) ---
+cask "font-meslo-lg-nerd-font"
+cask "font-hack-nerd-font"
+cask "font-d2coding"
+
+# --- 앱 ---
+cask "google-chrome"
+cask "claude"
+cask "chatgpt"
+cask "aside"
+cask "obsidian"
+cask "orbstack"       # Docker 대체. docker·docker-compose CLI 도 같이 온다
+cask "alfred"         # 라이선스는 직접 입력
+cask "bitwarden"
+cask "ticktick"
+cask "discord"
+cask "zoom"
+cask "google-drive"
+cask "tailscale-app"
+cask "gcloud-cli"
+cask "codexbar"
+cask "capcut"
+cask "vrew"
+cask "garmin-express"
+
+# --- App Store (먼저 App Store 에 로그인) ---
+mas "KakaoTalk", id: 869223134
+mas "Magnet", id: 441258766
+mas "Amphetamine", id: 937984704
+mas "JustFocus", id: 1142151959
+mas "Leaf", id: 576338668
+
+# --- brew 에 없어 직접 받는 앱 ---
+# Orca (번들 ID com.stablyai.orca) — cask "orca" 는 이름만 같은 다른 프로그램이라 쓰지 않는다
+
+# --- 선택: 2026-11 에 깔려 있었지만 계속 쓰는지 확인하지 못한 것 ---
+# brew "neonctl"
+# brew "watchman"
+# brew "switchaudio-osx"
+# brew "openai-whisper"
+# brew "summarize"
+# brew "gogcli"
+# tap "steipete/tap"; brew "steipete/tap/goplaces"; brew "steipete/tap/wacli"
+# cask "displaylink"
+# cask "tigervnc"
+# cask "nodebox"
+# cask "keycastr"
