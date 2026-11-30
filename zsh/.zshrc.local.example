@@ -1,0 +1,6 @@
+# ~/.zshrc.local — git에 올리지 않는 값. install.sh 가 없을 때만 이 예시를 복사한다.
+# 비밀값(API 키·OAuth secret)과 이 기기에만 맞는 설정을 여기에 둔다.
+
+# X(Twitter) API — xurl 등이 읽는다
+# export X_CLIENT_ID=""
+# export X_CLIENT_SECRET=""
